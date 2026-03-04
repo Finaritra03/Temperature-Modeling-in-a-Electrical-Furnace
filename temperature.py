@@ -122,7 +122,7 @@ tk.Label(
 ).pack(side="top")
 
 def champ(label):
-	tk.Label(fenetre, text=label, font="Arial 11").pack(pady=)
+	tk.Label(fenetre, text=label, font="Arial 11").pack(pady=10)
 	e = tk.Entry(fenetre, width=20, justify="center")
 	e.pack(pady=2)
 	return e
